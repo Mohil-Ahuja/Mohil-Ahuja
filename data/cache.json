@@ -7,15 +7,15 @@
   "JavaScript": 8739,
   "Makefile": 3619,
   "PowerShell": 4398,
-  "Python": 3007648,
+  "Python": 3043665,
   "Rust": 9060,
   "Shell": 29827,
   "TypeScript": 81567
  },
  "last": {
-  "at": "2026-11-17T10:42:00Z",
+  "at": "2026-11-29T19:13:39Z",
   "message": "",
-  "repo": "Mohil-Ahuja/ci-scratch"
+  "repo": "Mohil-Ahuja/lakekeeper"
  },
  "prs": [
   {
@@ -1080,8 +1080,8 @@
   "uniengage": []
  },
  "stats": {
-  "contrib_total": 863,
-  "last_push": "2026-11-17",
+  "contrib_total": 866,
+  "last_push": "2026-11-29",
   "primary_lang": "Python",
   "repos": 74
  }
