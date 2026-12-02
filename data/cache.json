@@ -13,9 +13,9 @@
   "TypeScript": 81567
  },
  "last": {
-  "at": "2026-11-29T19:13:39Z",
+  "at": "2026-12-01T02:13:11Z",
   "message": "",
-  "repo": "Mohil-Ahuja/lakekeeper"
+  "repo": "Mohil-Ahuja/clboss"
  },
  "prs": [
   {
@@ -44,7 +44,7 @@
    "number": 7331,
    "org": "paradedb",
    "repo": "paradedb/paradedb",
-   "state": "open",
+   "state": "closed",
    "title": "fix: order NULL and empty string groups correctly in Aggregate Scan",
    "url": "https://github.com/paradedb/paradedb/pull/7331"
   },
@@ -94,7 +94,7 @@
    "number": 10690,
    "org": "tursodatabase",
    "repo": "tursodatabase/turso",
-   "state": "open",
+   "state": "closed",
    "title": "core/mvcc: undo only the conflicting write in a shared autocommit transaction",
    "url": "https://github.com/tursodatabase/turso/pull/10690"
   },
@@ -210,11 +210,11 @@
   },
   {
    "created": "2026-10-12",
-   "merged": "",
+   "merged": "2026-12-01",
    "number": 1012,
    "org": "zitadel",
    "repo": "zitadel/oidc",
-   "state": "open",
+   "state": "merged",
    "title": "fix(rp): accept a refreshed ID token without a nonce",
    "url": "https://github.com/zitadel/oidc/pull/1012"
   },
@@ -514,7 +514,7 @@
    "number": 9604,
    "org": "ElementsProject",
    "repo": "ElementsProject/lightning",
-   "state": "open",
+   "state": "closed",
    "title": "openingd: reject a peer dust_limit_satoshis below 354 sat",
    "url": "https://github.com/ElementsProject/lightning/pull/9604"
   },
@@ -1080,8 +1080,8 @@
   "uniengage": []
  },
  "stats": {
-  "contrib_total": 866,
-  "last_push": "2026-11-29",
+  "contrib_total": 868,
+  "last_push": "2026-12-01",
   "primary_lang": "Python",
   "repos": 74
  }
