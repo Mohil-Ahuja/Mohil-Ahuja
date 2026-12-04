@@ -19,6 +19,46 @@
  },
  "prs": [
   {
+   "created": "2026-12-04",
+   "merged": "",
+   "number": 2665,
+   "org": "CESNET",
+   "repo": "CESNET/libyang",
+   "state": "open",
+   "title": "xpath BUGFIX evaluate comment() as an empty node set",
+   "url": "https://github.com/CESNET/libyang/pull/2665"
+  },
+  {
+   "created": "2026-12-04",
+   "merged": "",
+   "number": 2664,
+   "org": "CESNET",
+   "repo": "CESNET/libyang",
+   "state": "open",
+   "title": "parser BUGFIX do not expect a stored error item",
+   "url": "https://github.com/CESNET/libyang/pull/2664"
+  },
+  {
+   "created": "2026-12-04",
+   "merged": "",
+   "number": 2663,
+   "org": "CESNET",
+   "repo": "CESNET/libyang",
+   "state": "open",
+   "title": "xml BUGFIX unexpected end of input after '<'",
+   "url": "https://github.com/CESNET/libyang/pull/2663"
+  },
+  {
+   "created": "2026-12-04",
+   "merged": "",
+   "number": 2662,
+   "org": "CESNET",
+   "repo": "CESNET/libyang",
+   "state": "open",
+   "title": "parser lyb BUGFIX reject a child hash without a schema parent",
+   "url": "https://github.com/CESNET/libyang/pull/2662"
+  },
+  {
    "created": "2026-11-17",
    "merged": "2026-11-18",
    "number": 8307,
@@ -254,7 +294,7 @@
    "number": 6917,
    "org": "assimp",
    "repo": "assimp/assimp",
-   "state": "open",
+   "state": "closed",
    "title": "STEP: reject an empty FILE_SCHEMA list instead of reading past it",
    "url": "https://github.com/assimp/assimp/pull/6917"
   },
@@ -1080,9 +1120,9 @@
   "uniengage": []
  },
  "stats": {
-  "contrib_total": 869,
+  "contrib_total": 875,
   "last_push": "2026-11-30",
   "primary_lang": "Python",
-  "repos": 74
+  "repos": 75
  }
 }
