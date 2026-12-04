@@ -7,7 +7,7 @@
   "JavaScript": 8739,
   "Makefile": 3619,
   "PowerShell": 4398,
-  "Python": 3043665,
+  "Python": 3058053,
   "Rust": 9060,
   "Shell": 29827,
   "TypeScript": 81567
@@ -18,6 +18,16 @@
   "repo": "Mohil-Ahuja/help-wait-or-stay-silent"
  },
  "prs": [
+  {
+   "created": "2026-12-04",
+   "merged": "",
+   "number": 2666,
+   "org": "CESNET",
+   "repo": "CESNET/libyang",
+   "state": "open",
+   "title": "schema compile BUGFIX quote in a log path value",
+   "url": "https://github.com/CESNET/libyang/pull/2666"
+  },
   {
    "created": "2026-12-04",
    "merged": "",
@@ -1120,9 +1130,9 @@
   "uniengage": []
  },
  "stats": {
-  "contrib_total": 875,
+  "contrib_total": 880,
   "last_push": "2026-11-30",
   "primary_lang": "Python",
-  "repos": 75
+  "repos": 76
  }
 }
