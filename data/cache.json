@@ -13,9 +13,9 @@
   "TypeScript": 81567
  },
  "last": {
-  "at": "2026-11-30T17:17:28Z",
+  "at": "2026-12-04T08:17:37Z",
   "message": "",
-  "repo": "Mohil-Ahuja/help-wait-or-stay-silent"
+  "repo": "Mohil-Ahuja/amlb-hw4"
  },
  "prs": [
   {
@@ -640,11 +640,11 @@
   },
   {
    "created": "2026-10-02",
-   "merged": "",
+   "merged": "2026-12-04",
    "number": 6464,
    "org": "canonical",
    "repo": "canonical/snapcraft",
-   "state": "open",
+   "state": "merged",
    "title": "fix(models): allow project variables in app commands",
    "url": "https://github.com/canonical/snapcraft/pull/6464"
   },
@@ -1130,8 +1130,8 @@
   "uniengage": []
  },
  "stats": {
-  "contrib_total": 880,
-  "last_push": "2026-11-30",
+  "contrib_total": 884,
+  "last_push": "2026-12-04",
   "primary_lang": "Python",
   "repos": 76
  }
