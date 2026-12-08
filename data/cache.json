@@ -19,42 +19,52 @@
  },
  "prs": [
   {
-   "created": "2026-12-04",
+   "created": "2026-12-07",
    "merged": "",
-   "number": 2666,
+   "number": 2674,
    "org": "CESNET",
    "repo": "CESNET/libyang",
    "state": "open",
+   "title": "parser cbor BUGFIX double free of parsed nodes on error",
+   "url": "https://github.com/CESNET/libyang/pull/2674"
+  },
+  {
+   "created": "2026-12-04",
+   "merged": "2026-12-07",
+   "number": 2666,
+   "org": "CESNET",
+   "repo": "CESNET/libyang",
+   "state": "merged",
    "title": "schema compile BUGFIX quote in a log path value",
    "url": "https://github.com/CESNET/libyang/pull/2666"
   },
   {
    "created": "2026-12-04",
-   "merged": "",
+   "merged": "2026-12-07",
    "number": 2665,
    "org": "CESNET",
    "repo": "CESNET/libyang",
-   "state": "open",
+   "state": "merged",
    "title": "xpath BUGFIX evaluate comment() as an empty node set",
    "url": "https://github.com/CESNET/libyang/pull/2665"
   },
   {
    "created": "2026-12-04",
-   "merged": "",
+   "merged": "2026-12-07",
    "number": 2664,
    "org": "CESNET",
    "repo": "CESNET/libyang",
-   "state": "open",
+   "state": "merged",
    "title": "parser BUGFIX do not expect a stored error item",
    "url": "https://github.com/CESNET/libyang/pull/2664"
   },
   {
    "created": "2026-12-04",
-   "merged": "",
+   "merged": "2026-12-07",
    "number": 2663,
    "org": "CESNET",
    "repo": "CESNET/libyang",
-   "state": "open",
+   "state": "merged",
    "title": "xml BUGFIX unexpected end of input after '<'",
    "url": "https://github.com/CESNET/libyang/pull/2663"
   },
@@ -1130,7 +1140,7 @@
   "uniengage": []
  },
  "stats": {
-  "contrib_total": 874,
+  "contrib_total": 876,
   "last_push": "2026-12-05",
   "primary_lang": "Python",
   "repos": 76

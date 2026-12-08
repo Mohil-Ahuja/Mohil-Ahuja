@@ -4,14 +4,14 @@
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=9dd85e0517"><img alt="MOHIL AHUJA — CS + AI @ Plaksha  ·  systems, ML, and security" src="assets/hero-light.svg?v=9dd85e0517" width="880"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=85a52a0b98"><img alt="MOHIL AHUJA — CS + AI @ Plaksha  ·  systems, ML, and security" src="assets/hero-light.svg?v=85a52a0b98" width="880"></picture>
 
 </div>
 
 I work on the parts of a system that are easy to claim and hard to prove —
 latency you have to measure at the tail, permissions you have to enforce rather
 than document, a wrong number that still renders as a working page. Lately that
-has mostly meant fixing other people's production code: **89 pull requests** across **37 organisations** — **41 merged upstream**, 17 in review.
+has mostly meant fixing other people's production code: **90 pull requests** across **37 organisations** — **45 merged upstream**, 14 in review.
 
 Where a number appears below, it was measured, and the method is written down
 in that project's README.
@@ -22,7 +22,7 @@ in that project's README.
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg?v=9dd85e0517"><img alt="Open source contributions: 89 pull requests across 37 organisations, 41 merged" src="assets/oss-light.svg?v=9dd85e0517" width="880"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg?v=85a52a0b98"><img alt="Open source contributions: 90 pull requests across 37 organisations, 45 merged" src="assets/oss-light.svg?v=85a52a0b98" width="880"></picture>
 
 </div>
 
@@ -32,30 +32,30 @@ in that project's README.
 
 **Merged upstream**
 
+- [`CESNET/libyang#2666`](https://github.com/CESNET/libyang/pull/2666) — schema compile BUGFIX quote in a log path value _(merged 2026-12-07)_
+- [`CESNET/libyang#2665`](https://github.com/CESNET/libyang/pull/2665) — xpath BUGFIX evaluate comment() as an empty node set _(merged 2026-12-07)_
+- [`CESNET/libyang#2664`](https://github.com/CESNET/libyang/pull/2664) — parser BUGFIX do not expect a stored error item _(merged 2026-12-07)_
+- [`CESNET/libyang#2663`](https://github.com/CESNET/libyang/pull/2663) — xml BUGFIX unexpected end of input after '<' _(merged 2026-12-07)_
 - [`canonical/snapcraft#6464`](https://github.com/canonical/snapcraft/pull/6464) — fix(models): allow project variables in app commands _(merged 2026-12-04)_
-- [`zitadel/oidc#1012`](https://github.com/zitadel/oidc/pull/1012) — fix(rp): accept a refreshed ID token without a nonce _(merged 2026-12-01)_
-- [`getsentry/sentry-python#8307`](https://github.com/getsentry/sentry-python/pull/8307) — fix(gql): Scope the event processor to the query _(merged 2026-11-18)_
-- [`modelence/modelence#436`](https://github.com/modelence/modelence/pull/436) — fix(auth): keep a failing auth hook from failing login, signup and email verification _(merged 2026-11-16)_
-- [`getsentry/sentry-python#8227`](https://github.com/getsentry/sentry-python/pull/8227) — fix(gql): Remove credentials and query values from the transport URL _(merged 2026-11-10)_
-- …and 36 more merged upstream
+- …and 40 more merged upstream
 
 </td>
 <td width="50%" valign="top">
 
 **In review now**
 
-- [`CESNET/libyang#2666`](https://github.com/CESNET/libyang/pull/2666) — schema compile BUGFIX quote in a log path value _(opened 2026-12-04)_
-- [`CESNET/libyang#2665`](https://github.com/CESNET/libyang/pull/2665) — xpath BUGFIX evaluate comment() as an empty node set _(opened 2026-12-04)_
-- [`CESNET/libyang#2664`](https://github.com/CESNET/libyang/pull/2664) — parser BUGFIX do not expect a stored error item _(opened 2026-12-04)_
-- [`CESNET/libyang#2663`](https://github.com/CESNET/libyang/pull/2663) — xml BUGFIX unexpected end of input after '<' _(opened 2026-12-04)_
+- [`CESNET/libyang#2674`](https://github.com/CESNET/libyang/pull/2674) — parser cbor BUGFIX double free of parsed nodes on error _(opened 2026-12-07)_
 - [`CESNET/libyang#2662`](https://github.com/CESNET/libyang/pull/2662) — parser lyb BUGFIX reject a child hash without a schema parent _(opened 2026-12-04)_
-- …and 12 more open
+- [`ksedgwic/clboss#381`](https://github.com/ksedgwic/clboss/pull/381) — SwapManager: count a swap whose preimage is out as paid _(opened 2026-11-16)_
+- [`onecli/onecli#626`](https://github.com/onecli/onecli/pull/626) — fix(gitlab): cover GET /api/v4/user with a read tool so whoami isn't blocked _(opened 2026-10-26)_
+- [`assimp/assimp#6934`](https://github.com/assimp/assimp/pull/6934) — OpenGEX test: import files that end inside a property value _(opened 2026-10-13)_
+- …and 9 more open
 
 </td>
 </tr>
 </table>
 
-**Currently** — in [`CESNET/libyang`](https://github.com/CESNET/libyang): [`#2666`](https://github.com/CESNET/libyang/pull/2666) schema compile BUGFIX quote in a log path value, opened 2026-12-04.
+**Currently** — in [`CESNET/libyang`](https://github.com/CESNET/libyang): [`#2674`](https://github.com/CESNET/libyang/pull/2674) parser cbor BUGFIX double free of parsed nodes on error, opened 2026-12-07.
 
 ---
 
@@ -64,9 +64,9 @@ in that project's README.
 <div align="center">
 
 <table>
-<tr><td width="50%" valign="top"><a href="https://github.com/Mohil-Ahuja/low-latency-order-book-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-orderbook-dark.svg?v=9dd85e0517"><img alt="low-latency-order-book-engine — 4.74 µs. p50 rebuild latency over 15,213,070 real NASDAQ ITCH messages" src="assets/tile-orderbook-light.svg?v=9dd85e0517" width="428"></picture></a></td><td width="50%" valign="top"><a href="https://github.com/Mohil-Ahuja/Steward"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-steward-dark.svg?v=9dd85e0517"><img alt="steward — MCP authz. per-action permission scopes and audit trail for LLM agents" src="assets/tile-steward-light.svg?v=9dd85e0517" width="428"></picture></a></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/Mohil-Ahuja/TreeCanopySegmentor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-canopy-dark.svg?v=9dd85e0517"><img alt="tree-canopy-segmentor — 0.42 mAP. up from 0.33 across 100+ experiments · 14th of 143 teams" src="assets/tile-canopy-light.svg?v=9dd85e0517" width="428"></picture></a></td><td width="50%" valign="top"><a href="https://communityfund.stellar.org/submissions/recE9zzY2T4XFAHpE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-kryo-dark.svg?v=9dd85e0517"><img alt="kryo — $10K grant. Stellar Development Foundation · real-time payment settlement" src="assets/tile-kryo-light.svg?v=9dd85e0517" width="428"></picture></a></td></tr>
-<tr><td width="50%" valign="top"><a href="https://apps.apple.com/in/app/uniengage/id6764577363"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-uniengage-dark.svg?v=9dd85e0517"><img alt="uniengage — iOS live. co-founded · DPIIT-recognised · 500+ student pilot" src="assets/tile-uniengage-light.svg?v=9dd85e0517" width="428"></picture></a></td><td width="50%"></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Mohil-Ahuja/low-latency-order-book-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-orderbook-dark.svg?v=85a52a0b98"><img alt="low-latency-order-book-engine — 4.74 µs. p50 rebuild latency over 15,213,070 real NASDAQ ITCH messages" src="assets/tile-orderbook-light.svg?v=85a52a0b98" width="428"></picture></a></td><td width="50%" valign="top"><a href="https://github.com/Mohil-Ahuja/Steward"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-steward-dark.svg?v=85a52a0b98"><img alt="steward — MCP authz. per-action permission scopes and audit trail for LLM agents" src="assets/tile-steward-light.svg?v=85a52a0b98" width="428"></picture></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Mohil-Ahuja/TreeCanopySegmentor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-canopy-dark.svg?v=85a52a0b98"><img alt="tree-canopy-segmentor — 0.42 mAP. up from 0.33 across 100+ experiments · 14th of 143 teams" src="assets/tile-canopy-light.svg?v=85a52a0b98" width="428"></picture></a></td><td width="50%" valign="top"><a href="https://communityfund.stellar.org/submissions/recE9zzY2T4XFAHpE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-kryo-dark.svg?v=85a52a0b98"><img alt="kryo — $10K grant. Stellar Development Foundation · real-time payment settlement" src="assets/tile-kryo-light.svg?v=85a52a0b98" width="428"></picture></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://apps.apple.com/in/app/uniengage/id6764577363"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-uniengage-dark.svg?v=85a52a0b98"><img alt="uniengage — iOS live. co-founded · DPIIT-recognised · 500+ student pilot" src="assets/tile-uniengage-light.svg?v=85a52a0b98" width="428"></picture></a></td><td width="50%"></td></tr>
 </table>
 
 </div>
@@ -83,7 +83,7 @@ in that project's README.
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capability-dark.svg?v=9dd85e0517"><img alt="Capability matrix" src="assets/capability-light.svg?v=9dd85e0517" width="880"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capability-dark.svg?v=85a52a0b98"><img alt="Capability matrix" src="assets/capability-light.svg?v=85a52a0b98" width="880"></picture>
 
 </div>
 
@@ -106,4 +106,4 @@ in that project's README.
 [Email](mailto:mohilahuja@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohil-ahuja-ba559722b/) · India
 
 <sub>Contribution counts, panels and the lists above are rebuilt from the
-GitHub API every six hours. Output last changed 2026-12-07.</sub>
+GitHub API every six hours. Output last changed 2026-12-08.</sub>
