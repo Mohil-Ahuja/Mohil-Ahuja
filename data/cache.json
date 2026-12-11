@@ -13,11 +13,31 @@
   "TypeScript": 81567
  },
  "last": {
-  "at": "2026-12-10T12:57:27Z",
+  "at": "2026-12-11T10:44:55Z",
   "message": "",
   "repo": "Mohil-Ahuja/lakekeeper"
  },
  "prs": [
+  {
+   "created": "2026-12-11",
+   "merged": "",
+   "number": 26230,
+   "org": "php",
+   "repo": "php/php-src",
+   "state": "open",
+   "title": "Fix GH-26177: Phar: use-after-free of a symlink target's stream",
+   "url": "https://github.com/php/php-src/pull/26230"
+  },
+  {
+   "created": "2026-12-11",
+   "merged": "2026-12-11",
+   "number": 2677,
+   "org": "CESNET",
+   "repo": "CESNET/libyang",
+   "state": "merged",
+   "title": "bits BUGFIX bitmap size with the highest bit position",
+   "url": "https://github.com/CESNET/libyang/pull/2677"
+  },
   {
    "created": "2026-12-07",
    "merged": "2026-12-10",
@@ -1140,9 +1160,9 @@
   "uniengage": []
  },
  "stats": {
-  "contrib_total": 880,
-  "last_push": "2026-12-10",
+  "contrib_total": 884,
+  "last_push": "2026-12-11",
   "primary_lang": "Python",
-  "repos": 76
+  "repos": 77
  }
 }
