@@ -730,11 +730,11 @@
   },
   {
    "created": "2026-09-17",
-   "merged": "",
+   "merged": "2026-12-15",
    "number": 2219,
    "org": "traceroot-ai",
    "repo": "traceroot-ai/traceroot",
-   "state": "open",
+   "state": "merged",
    "title": "fix(billing): stop a subscribed workspace from starting a second checkout",
    "url": "https://github.com/traceroot-ai/traceroot/pull/2219"
   },
@@ -1160,7 +1160,7 @@
   "uniengage": []
  },
  "stats": {
-  "contrib_total": 925,
+  "contrib_total": 935,
   "last_push": "2026-12-11",
   "primary_lang": "Python",
   "repos": 77
