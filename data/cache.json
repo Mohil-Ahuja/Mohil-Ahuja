@@ -280,11 +280,11 @@
   },
   {
    "created": "2026-10-13",
-   "merged": "",
+   "merged": "2026-12-16",
    "number": 2116,
    "org": "lakekeeper",
    "repo": "lakekeeper/lakekeeper",
-   "state": "open",
+   "state": "merged",
    "title": "feat(io): read small objects without a HEAD on S3 and ADLS",
    "url": "https://github.com/lakekeeper/lakekeeper/pull/2116"
   },
@@ -1160,7 +1160,7 @@
   "uniengage": []
  },
  "stats": {
-  "contrib_total": 935,
+  "contrib_total": 937,
   "last_push": "2026-12-11",
   "primary_lang": "Python",
   "repos": 77
