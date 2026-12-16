@@ -310,11 +310,11 @@
   },
   {
    "created": "2026-10-12",
-   "merged": "",
+   "merged": "2026-12-16",
    "number": 6919,
    "org": "assimp",
    "repo": "assimp/assimp",
-   "state": "open",
+   "state": "merged",
    "title": "X3D: stop the exporter's light lookup at the end of the light array",
    "url": "https://github.com/assimp/assimp/pull/6919"
   },
@@ -1160,7 +1160,7 @@
   "uniengage": []
  },
  "stats": {
-  "contrib_total": 937,
+  "contrib_total": 938,
   "last_push": "2026-12-11",
   "primary_lang": "Python",
   "repos": 77
