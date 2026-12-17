@@ -340,11 +340,11 @@
   },
   {
    "created": "2026-10-10",
-   "merged": "",
+   "merged": "2026-12-17",
    "number": 6915,
    "org": "assimp",
    "repo": "assimp/assimp",
-   "state": "open",
+   "state": "merged",
    "title": "Importer: reject scenes without a root node",
    "url": "https://github.com/assimp/assimp/pull/6915"
   },
@@ -1160,7 +1160,7 @@
   "uniengage": []
  },
  "stats": {
-  "contrib_total": 941,
+  "contrib_total": 943,
   "last_push": "2026-12-11",
   "primary_lang": "Python",
   "repos": 77
